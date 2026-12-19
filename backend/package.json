@@ -1,0 +1,41 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "typecheck": "tsc --noEmit",
+    "security:test": "tsx security/attack.ts",
+    "security:test2": "tsx security/attack2.ts",
+    "security:test3": "tsx security/attack3.ts",
+    "security:test4": "tsx security/attack4.ts",
+    "security:all": "tsx security/attack.ts && tsx security/attack2.ts && tsx security/attack3.ts && tsx security/attack4.ts && tsx security/attack5.ts && tsx security/attack6.ts",
+    "security:test5": "tsx security/attack5.ts",
+    "security:test6": "tsx security/attack6.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.19",
+    "mongoose": "^9.13.1",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "mingo": "^7.2.8",
+    "mongodb-memory-server": "^11.4.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

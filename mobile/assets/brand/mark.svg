@@ -1,0 +1,35 @@
+<!-- Visit Mauritania mark: setting sun, stone minaret of the ancient ksour, Adrar dunes -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2a65a"/>
+      <stop offset="1" stop-color="#b5562b"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf6ea"/>
+      <stop offset="1" stop-color="#f4d3a8"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="512" cy="512" r="330"/></clipPath>
+  </defs>
+  <g clip-path="url(#disc)">
+    <rect width="1024" height="1024" fill="url(#sky)"/>
+    <circle cx="512" cy="470" r="215" fill="url(#sun)"/>
+    <!-- minaret -->
+    <g fill="#5a2a14">
+      <path d="M452 330 h120 v380 h-120 z"/>
+      <path d="M440 318 h144 v26 h-144 z"/>
+      <path d="M452 318 l12 -26 l12 26 z M500 318 l12 -26 l12 26 z M548 318 l12 -26 l12 26 z"/>
+    </g>
+    <g fill="#f6efe3">
+      <rect x="497" y="390" width="30" height="46" rx="15"/>
+      <rect x="497" y="480" width="30" height="46" rx="15"/>
+    </g>
+    <circle cx="512" cy="268" r="14" fill="#fffdf9"/>
+    <circle cx="512" cy="242" r="10" fill="#fffdf9"/>
+    <!-- dunes -->
+    <path d="M150 700 C 300 600, 420 640, 520 690 S 760 640, 900 690 V 900 H 150 Z" fill="#d9a66b"/>
+    <path d="M150 760 C 330 680, 470 720, 600 770 S 820 730, 900 750 V 900 H 150 Z" fill="#c07a3f"/>
+    <path d="M150 830 C 320 790, 520 820, 900 800 V 900 H 150 Z" fill="#0f6e6e"/>
+  </g>
+  <circle cx="512" cy="512" r="324" fill="none" stroke="#5a2a14" stroke-width="12"/>
+</svg>
